@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Creator Mode — a bold YouTube creator course landing page concept by Preetham LS.">
+<title>CREATOR MODE — Build Your YouTube Channel</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+:root{--bg:#090a0f;--panel:#12141d;--panel2:#191c27;--white:#f5f5f7;--muted:#a0a4b4;--red:#ff3854;--orange:#ff8b52;--lime:#c9ff5b;--line:#ffffff18}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--white);font-family:'DM Sans',sans-serif;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1160px,calc(100% - 48px));margin:auto}
+header{position:relative;z-index:5;border-bottom:1px solid var(--line);background:#090a0fdd;backdrop-filter:blur(16px)}
+nav{height:78px;display:flex;align-items:center;justify-content:space-between}
+.brand{font-family:'Space Grotesk';font-size:18px;font-weight:700;letter-spacing:.08em}
+.brand b{color:var(--red)}
+.navlinks{display:flex;align-items:center;gap:30px;font-size:12px;color:#c4c6d1;font-weight:700}
+.navlinks a:hover{color:var(--lime)}
+.navbtn{padding:12px 17px;background:var(--red);color:#fff;border-radius:7px}
+.hero{position:relative;display:grid;grid-template-columns:1.02fr .98fr;gap:35px;align-items:center;padding:78px 0 85px;min-height:650px}
+.hero:before{content:"";position:absolute;width:500px;height:500px;border-radius:50%;background:#ff385414;filter:blur(80px);top:40px;left:-170px;pointer-events:none}
+.hero-copy{position:relative;z-index:1}
+.pill{display:inline-flex;align-items:center;gap:9px;border:1px solid #ffffff24;background:#ffffff08;border-radius:40px;padding:9px 13px;font-size:10px;letter-spacing:.13em;text-transform:uppercase;color:#d8d9e2;font-weight:700}
+.pulse{width:7px;height:7px;border-radius:50%;background:var(--lime);box-shadow:0 0 12px var(--lime)}
+h1,h2,h3{font-family:'Space Grotesk',sans-serif}
+h1{font-size:clamp(55px,7.5vw,91px);line-height:.91;letter-spacing:-.075em;margin:27px 0 23px}
+h1 .stroke{color:transparent;-webkit-text-stroke:1.5px #f5f5f7}
+h1 .red{color:var(--red)}
+.lead{max-width:490px;color:#b0b3c0;font-size:15px;line-height:1.85}
+.actions{display:flex;align-items:center;gap:19px;margin-top:31px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:13px;padding:16px 21px;border-radius:7px;background:var(--red);font-size:11px;letter-spacing:.1em;font-weight:800;box-shadow:0 12px 32px #ff38542b;transition:.2s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 17px 38px #ff38545c}
+.ghost{font-size:12px;font-weight:700;color:#d2d3dc;border-bottom:1px solid #777b8b;padding-bottom:5px}
+.stats{display:flex;gap:30px;margin-top:43px;padding-top:22px;border-top:1px solid var(--line);max-width:460px}
+.stat strong{font-family:'Space Grotesk';font-size:21px;display:block}
+.stat small{font-size:10px;color:#858a9b;letter-spacing:.09em;text-transform:uppercase}
+.visual{position:relative;min-height:470px;display:grid;place-items:center}
+.visual-glow{position:absolute;width:390px;height:390px;border-radius:50%;background:radial-gradient(circle,#ff38542b,transparent 68%);filter:blur(8px)}
+.video-card{position:relative;width:min(100%,490px);aspect-ratio:1.18;background:linear-gradient(145deg,#252938,#11131c);border:1px solid #ffffff24;border-radius:19px;padding:17px;box-shadow:0 35px 90px #000a;transform:rotate(2deg);overflow:hidden}
+.video-top{display:flex;align-items:center;justify-content:space-between;font-size:9px;letter-spacing:.16em;color:#c6c9d4;font-weight:800}
+.live-dot{color:#ff6579}
+.video-art{position:absolute;inset:54px 17px 17px;border-radius:12px;overflow:hidden;background:radial-gradient(circle at 70% 30%,#ff8b5266,transparent 30%),linear-gradient(135deg,#3a2034,#161b2a 58%,#202a32)}
+.video-art:before{content:"";position:absolute;width:240px;height:240px;border:1px solid #ffffff24;border-radius:50%;right:-50px;top:-45px;box-shadow:0 0 0 30px #ffffff08,0 0 0 60px #ffffff05}
+.video-art:after{content:"";position:absolute;width:190px;height:250px;right:45px;bottom:-80px;background:linear-gradient(150deg,#ffb36d,#ff3854);clip-path:polygon(50% 0,100% 100%,0 100%);opacity:.85;filter:drop-shadow(0 0 35px #ff385466)}
+.art-label{position:absolute;left:25px;top:29px;z-index:2;font-family:'Space Grotesk';font-size:clamp(28px,4vw,43px);font-weight:700;line-height:.94;letter-spacing:-.06em;text-transform:uppercase}
+.art-label span{color:var(--lime)}
+.play{position:absolute;z-index:3;left:50%;top:55%;transform:translate(-50%,-50%);width:65px;height:65px;border-radius:50%;background:#fff;display:grid;place-items:center;color:var(--red);font-size:21px;padding-left:4px;box-shadow:0 0 0 12px #ffffff22}
+.floating{position:absolute;z-index:4;padding:13px 16px;border:1px solid #ffffff25;background:#171a25eF;backdrop-filter:blur(12px);border-radius:10px;box-shadow:0 15px 40px #0008}
+.float-one{left:-10px;top:65px;transform:rotate(-5deg)}
+.float-two{right:-5px;bottom:50px;transform:rotate(4deg)}
+.floating strong{display:block;font-family:'Space Grotesk';font-size:18px}
+.floating small{color:#a9adbb;font-size:9px;letter-spacing:.08em;text-transform:uppercase}
+.ticker{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:#0e1017;padding:18px 0;overflow:hidden}
+.ticker-inner{display:flex;justify-content:space-between;gap:24px;white-space:nowrap;color:#969bab;font-family:'Space Grotesk';font-weight:700;font-size:11px;letter-spacing:.18em}
+.ticker span{color:var(--red)}
+.section{padding:94px 0}
+.section-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:34px}
+.eyebrow{color:var(--lime);font-size:10px;letter-spacing:.2em;font-weight:800;text-transform:uppercase}
+.section h2{font-size:clamp(36px,5vw,55px);letter-spacing:-.065em;line-height:1.02;margin-top:13px}
+.section-head p{max-width:370px;color:var(--muted);font-size:13px;line-height:1.8}
+.modules{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}
+.module{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:23px 20px;min-height:225px;transition:.25s}
+.module:hover{transform:translateY(-6px);border-color:#ff385477;background:#171923}
+.module .number{font-family:'Space Grotesk';font-size:11px;color:var(--red);font-weight:700}
+.module .symbol{font-size:24px;margin:25px 0 15px}
+.module h3{font-size:17px;margin-bottom:9px}
+.module p{font-size:11px;line-height:1.7;color:#a4a8b6}
+.path{display:grid;grid-template-columns:.8fr 1.2fr;gap:55px;align-items:start}
+.path-intro{position:sticky;top:35px}
+.path-intro p{font-size:13px;color:var(--muted);line-height:1.8;margin-top:17px;max-width:330px}
+.lesson-list{border-top:1px solid var(--line)}
+.lesson{display:grid;grid-template-columns:48px 1fr auto;align-items:center;gap:15px;padding:20px 0;border-bottom:1px solid var(--line)}
+.lesson-num{width:38px;height:38px;border:1px solid #ffffff24;border-radius:9px;display:grid;place-items:center;color:var(--lime);font-family:'Space Grotesk';font-size:12px}
+.lesson h3{font-size:15px;margin-bottom:5px}
+.lesson p{font-size:11px;color:#969bab}
+.duration{font-size:10px;color:#8e93a3;white-space:nowrap}
+.outcome{padding:0 0 90px}
+.outcome-box{position:relative;overflow:hidden;border-radius:16px;background:linear-gradient(115deg,#222936,#141720);border:1px solid #ffffff1c;padding:54px;display:flex;justify-content:space-between;align-items:center;gap:30px}
+.outcome-box:after{content:"";position:absolute;width:300px;height:300px;border-radius:50%;background:#c9ff5b18;filter:blur(50px);right:15%;top:-180px}
+.outcome-copy{position:relative;z-index:1}
+.outcome h2{font-size:clamp(34px,4vw,49px);letter-spacing:-.06em;margin-top:12px}
+.outcome p{font-size:12px;color:#b0b4c1;line-height:1.8;margin-top:12px;max-width:500px}
+.outcome .btn{position:relative;z-index:1;white-space:nowrap}
+footer{border-top:1px solid var(--line);padding:26px 0}
+.footer-inner{display:flex;justify-content:space-between;align-items:center;gap:20px}
+footer p{font-size:10px;color:#818797;text-align:right;line-height:1.7}
+@media(max-width:850px){.hero{grid-template-columns:1fr;padding-top:58px}.visual{min-height:430px}.modules{grid-template-columns:repeat(2,1fr)}.path{grid-template-columns:1fr;gap:25px}.path-intro{position:static}.outcome-box{padding:38px;align-items:flex-start;flex-direction:column}}
+@media(max-width:560px){.wrap{width:calc(100% - 34px)}nav{height:68px}.navlinks{gap:12px}.navlinks a:not(.navbtn){display:none}.hero{padding:48px 0 55px;gap:25px}h1{font-size:62px}.stats{gap:17px}.stat strong{font-size:18px}.visual{min-height:350px}.video-card{width:95%}.float-one{left:0;top:28px}.float-two{right:0;bottom:20px}.ticker-inner{justify-content:flex-start}.section{padding:68px 0}.section-head{display:block}.section-head p{margin-top:15px}.modules{grid-template-columns:1fr}.module{min-height:180px}.module .symbol{margin:16px 0 10px}.lesson{grid-template-columns:42px 1fr auto;gap:10px}.lesson h3{font-size:13px}.duration{font-size:9px}.outcome{padding-bottom:60px}.outcome-box{padding:30px 24px}.footer-inner{align-items:flex-start;flex-direction:column}footer p{text-align:left}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="#">CREATOR<span style="color:var(--red)">.</span>MODE</a>
+      <div class="navlinks">
+        <a href="#curriculum">CURRICULUM</a>
+        <a href="#roadmap">YOUR ROADMAP</a>
+        <a class="navbtn" href="#enroll">GET STARTED ↗</a>
+      </div>
+    </nav>
+  </div>
+</header>
+<main>
+<section class="wrap hero">
+  <div class="hero-copy">
+    <div class="pill"><i class="pulse"></i> THE YOUTUBE CREATOR COURSE</div>
+    <h1>Make your<br>ideas <span class="stroke">impossible</span><br>to <span class="red">ignore.</span></h1>
+    <p class="lead">Stop guessing what to post. Learn the creative system behind stronger videos — from your first channel setup to smarter storytelling, thumbnails, editing, and growth.</p>
+    <div class="actions">
+      <a class="btn" href="#curriculum">EXPLORE THE COURSE <span>↗</span></a>
+      <a class="ghost" href="#roadmap">See what you'll learn ↓</a>
+    </div>
+    <div class="stats">
+      <div class="stat"><strong>04</strong><small>Learning stages</small></div>
+      <div class="stat"><strong>12</strong><small>Core lessons</small></div>
+      <div class="stat"><strong>01</strong><small>Creator mindset</small></div>
+    </div>
+  </div>
+  <div class="visual">
+    <div class="visual-glow"></div>
+    <div class="floating float-one"><strong>IDEA → VIDEO</strong><small>Turn creativity into content</small></div>
+    <div class="video-card">
+      <div class="video-top"><span>CREATOR MODE / 001</span><span class="live-dot">● START CREATING</span></div>
+      <div class="video-art">
+        <div class="art-label">YOUR<br>CHANNEL.<br><span>YOUR RULES.</span></div>
+        <div class="play">▶</div>
+      </div>
+    </div>
+    <div class="floating float-two"><strong>CREATE. EDIT. GROW.</strong><small>Your creator journey starts here</small></div>
+  </div>
+</section>
+
+<div class="ticker"><div class="wrap ticker-inner">
+  <div>FIND YOUR VOICE <span>✳</span></div><div>MAKE BETTER VIDEOS <span>✳</span></div><div>BUILD YOUR AUDIENCE <span>✳</span></div><div>KEEP CREATING <span>✳</span></div>
+</div></div>
+
+<section class="wrap section" id="curriculum">
+  <div class="section-head">
+    <div><div class="eyebrow">The creator toolkit</div><h2>From blank page<br>to publish button.</h2></div>
+    <p>A practical learning path that breaks the YouTube journey into manageable skills. Learn the fundamentals, then put them into practice with your own channel.</p>
+  </div>
+  <div class="modules">
+    <article class="module"><div class="number">01 / FOUNDATION</div><div class="symbol">◉</div><h3>Build your channel</h3><p>Choose a niche, define your audience, shape your channel identity, and set up your creator home.</p></article>
+    <article class="module"><div class="number">02 / STORY</div><div class="symbol">✳</div><h3>Create the content</h3><p>Find video ideas, write stronger hooks, structure a story, and keep viewers interested.</p></article>
+    <article class="module"><div class="number">03 / PRODUCTION</div><div class="symbol">▣</div><h3>Shoot & edit</h3><p>Understand framing, lighting, audio, editing rhythm, and a repeatable video workflow.</p></article>
+    <article class="module"><div class="number">04 / GROWTH</div><div class="symbol">↗</div><h3>Publish & improve</h3><p>Design clickable thumbnails, write clear titles, read analytics, and learn from every upload.</p></article>
+  </div>
+</section>
+
+<section class="wrap section" id="roadmap">
+  <div class="path">
+    <div class="path-intro">
+      <div class="eyebrow">Inside the course</div>
+      <h2 style="font-size:clamp(38px,5vw,58px);letter-spacing:-.07em;line-height:1">Your next<br>12 steps.</h2>
+      <p>Follow the lessons in order or jump to the skill you want to strengthen. Each topic is designed to lead to a practical action for your channel.</p>
+    </div>
+    <div class="lesson-list">
+      <article class="lesson"><div class="lesson-num">01</div><div><h3>Find your niche & audience</h3><p>Choose a direction people can recognise.</p></div><span class="duration">START HERE</span></article>
+      <article class="lesson"><div class="lesson-num">02</div><div><h3>Set up your YouTube channel</h3><p>Build a clear and consistent channel identity.</p></div><span class="duration">FOUNDATION</span></article>
+      <article class="lesson"><div class="lesson-num">03</div><div><h3>Generate video ideas</h3><p>Build a useful list of topics to create.</p></div><span class="duration">IDEATION</span></article>
+      <article class="lesson"><div class="lesson-num">04</div><div><h3>Write hooks & scripts</h3><p>Give viewers a reason to keep watching.</p></div><span class="duration">STORY</span></article>
+      <article class="lesson"><div class="lesson-num">05</div><div><h3>Film with what you have</h3><p>Use framing, light, and clear audio.</p></div><span class="duration">PRODUCTION</span></article>
+      <article class="lesson"><div class="lesson-num">06</div><div><h3>Edit for pace & clarity</h3><p>Make every cut serve the story.</p></div><span class="duration">EDITING</span></article>
+      <article class="lesson"><div class="lesson-num">07</div><div><h3>Design better thumbnails</h3><p>Communicate one compelling idea visually.</p></div><span class="duration">DESIGN</span></article>
+      <article class="lesson"><div class="lesson-num">08</div><div><h3>Titles, descriptions & search</h3><p>Help the right viewers understand your video.</p></div><span class="duration">PUBLISHING</span></article>
+      <article class="lesson"><div class="lesson-num">09</div><div><h3>Understand YouTube analytics</h3><p>Use audience signals to improve your work.</p></div><span class="duration">INSIGHTS</span></article>
+      <article class="lesson"><div class="lesson-num">10</div><div><h3>Build a repeatable schedule</h3><p>Create consistently without burning out.</p></div><span class="duration">WORKFLOW</span></article>
+      <article class="lesson"><div class="lesson-num">11</div><div><h3>Learn from each upload</h3><p>Review, test, and refine your next video.</p></div><span class="duration">IMPROVEMENT</span></article>
+      <article class="lesson"><div class="lesson-num">12</div><div><h3>Plan your first content series</h3><p>Turn one good idea into a channel direction.</p></div><span class="duration">NEXT LEVEL</span></article>
+    </div>
+  </div>
+</section>
+
+<section class="wrap outcome" id="enroll">
+  <div class="outcome-box">
+    <div class="outcome-copy">
+      <div class="eyebrow">Your creator era starts now</div>
+      <h2>Don't just watch.<br>Make something.</h2>
+      <p>Pick one idea, create your first video, and improve with every upload. Your channel grows one thoughtful step at a time.</p>
+    </div>
+    <a class="btn" href="https://www.youtube.com/creators/" target="_blank" rel="noopener">EXPLORE YOUTUBE CREATORS ↗</a>
+  </div>
+</section>
+</main>
+<footer><div class="wrap footer-inner">
+  <a class="brand" href="#">CREATOR<span style="color:var(--red)">.</span>MODE</a>
+  <p>Course landing-page concept by PREETHAM LS.<br>Independent educational concept. Not affiliated with YouTube or Google.</p>
+</div></footer>
+</body>
+</html>
